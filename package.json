@@ -1,0 +1,7 @@
+{
+  "name": "konseconlab",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"require('node:fs').accessSync('public/index.html')\""
+  }
+}
